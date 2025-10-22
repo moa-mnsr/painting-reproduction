@@ -1,0 +1,26 @@
+body {
+    width: 100vw;
+    background-color: #D98155;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+
+    background: linear-gradient(
+    135deg,
+    #D98155,
+    #E3B07A,
+    #D2A56B,
+    #F1D2A4
+  );
+  min-height: 100vh;
+  margin: 0;
+}
+.flex {
+    margin: 0 5rem;
+    padding: 5rem;
+    background-color: snow;
+    display: flex;
+    justify-content: center;
+
+}

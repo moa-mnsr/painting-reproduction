@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="204px" height="132px" viewBox="0 0 204 132" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>Path</title>
+    <defs>
+        <radialGradient cx="82.4626063%" cy="79.7695436%" fx="82.4626063%" fy="79.7695436%" r="43.5543155%" gradientTransform="translate(0.8246, 0.7977), scale(0.6437, 1), rotate(-136.8819), translate(-0.8246, -0.7977)" id="radialGradient-1">
+            <stop stop-color="#DE745D" offset="0%"></stop>
+            <stop stop-color="#D95230" offset="100%"></stop>
+        </radialGradient>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <polygon id="Path" fill="url(#radialGradient-1)" points="99.8641009 0.290020106 203.391818 107.670091 139.04774 131.222521 -0.00665249405 98.7323133"></polygon>
+    </g>
+</svg>
